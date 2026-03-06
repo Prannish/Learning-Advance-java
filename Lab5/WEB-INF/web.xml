@@ -1,0 +1,63 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         version="3.1">
+
+    <servlet>
+        <servlet-name>Program1</servlet-name>
+        <servlet-class>Program1</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Program1</servlet-name>
+        <url-pattern>/program1</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>Program2</servlet-name>
+        <servlet-class>Program2</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Program2</servlet-name>
+        <url-pattern>/program2</url-pattern>
+    </servlet-mapping>
+
+<servlet>
+    <servlet-name>Program3</servlet-name>
+    <servlet-class>Program3</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>Program3</servlet-name>
+    <url-pattern>/program3</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>Program4</servlet-name>
+    <servlet-class>Program4</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>Program4</servlet-name>
+    <url-pattern>/program4</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>Program5</servlet-name>
+    <servlet-class>Program5</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>Program5</servlet-name>
+    <url-pattern>/program5</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>Program6</servlet-name>
+    <servlet-class>Program6</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>Program6</servlet-name>
+    <url-pattern>/program6</url-pattern>
+</servlet-mapping>
+
+</web-app>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hidden Field Session Tracking</title>
+
+    <script>
+        function setHiddenValue() {
+            document.getElementById("hcollege").value =
+                document.getElementById("college").value;
+        }
+    </script>
+
+</head>
+<body>
+
+<h2>Hidden Field Session Tracking</h2>
+
+<form action="program6" method="get" onsubmit="setHiddenValue()">
+
+    Name:
+    <input type="text" name="username"><br><br>
+
+    College:
+    <input type="text" id="college"><br><br>
+
+    <!-- Hidden field -->
+    <input type="hidden" name="college" id="hcollege">
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
